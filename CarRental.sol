@@ -15,7 +15,7 @@ contract CarRental {
 
     // modifiers
     modifier onlyOwner() {
-        require(msg.sender == owner, "Go away.");
+        require(msg.sender == owner, "Only for the owner, sorry!");
         _;
     }
 
